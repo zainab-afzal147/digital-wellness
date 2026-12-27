@@ -1,0 +1,4 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><title>Wellness report</title></head><body>
+<main><h1>Wellness report: <%= user.name %></h1><p>Total focus: <%= minutes %> minutes</p>
+<h2>Goals</h2><ul><% goals.forEach(g => { %><li><%= g.title %> (<%= g.completed ? "done" : "open" %>)</li><% }) %></ul>
+<h2>Sleep</h2><ul><% sleep.forEach(s => { %><li><%= s.bedtime %> to <%= s.wakeTime %>: <%= s.hours %> h</li><% }) %></ul></main></body></html>
